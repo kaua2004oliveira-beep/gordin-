@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tu é! </title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #2678f3, #081f86);
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+      margin: 0;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    h1 {
+      color: #fff;
+      font-size: 2em;
+    }
+
+    .buttons {
+      margin-top: 30px;
+      position: relative;
+    }
+
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      margin: 10px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .yes {
+      background-color: #110266;
+      color: #fff;
+    }
+
+    .yes:hover {
+      background-color: #065ea7;
+    }
+
+    .no {
+      background-color: #ddd;
+      color: #333;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>tu quer dar muito é seu teu cu e chupar rola</h1>
+    <div class="buttons">
+      <button class="yes" onclick="alert('viadin gayzao da porra, sempre soube')">Sim</button>
+      <button class="no" id="noBtn">Não</button>
+    </div>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById('noBtn');
+
+    function moveButton() {
+      const x = Math.random() * (window.innerWidth - noBtn.clientWidth);
+      const y = Math.random() * (window.innerHeight - noBtn.clientHeight);
+      noBtn.style.left = `${x}px`;
+      noBtn.style.top = `${y}px`;
+    }
+
+    // Para computador (mouse)
+    noBtn.addEventListener('mouseover', moveButton);
+
+    // Para celular (toque)
+    noBtn.addEventListener('touchstart', moveButton);
+  </script>
+</body>
+</html>
